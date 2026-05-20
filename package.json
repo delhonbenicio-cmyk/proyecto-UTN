@@ -1,0 +1,16 @@
+{
+  "name": "clase-13-backend-utn",
+  "version": "1.0.0",
+  "description": "a simple api users",
+  "main": "app.js",
+  "scripts": {
+    "dev": "node --watch app.js"
+  },
+  "keywords": [],
+  "author": "delhonbenicio@gmail.com",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "bcryptjs": "^3.0.3"
+  }
+}
